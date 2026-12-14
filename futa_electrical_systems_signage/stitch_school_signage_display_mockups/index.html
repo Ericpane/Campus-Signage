@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en" data-sig-hub>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SESE Announcement Board: screens, player and specs</title>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/hub.css">
+  <script src="assets/js/tokens.js"></script>
+  <script src="assets/js/signage.js"></script>
+</head>
+<body>
+  <main class="hub">
+    <header class="hub-head">
+      <h1>SESE Announcement Board</h1>
+      <p class="hub-lede">Every screen is live. Open one, or start the player to watch the loop.</p>
+      <div class="hub-toggle" role="group" aria-label="Screen shape">
+        <button type="button" data-orient="16_9" aria-pressed="true">Landscape 16:9</button>
+        <button type="button" data-orient="9_16" aria-pressed="false">Portrait 9:16</button>
+      </div>
+    </header>
+
+    <section aria-labelledby="h-screens">
+      <h2 id="h-screens">Screens</h2>
+      <ul class="hub-grid" id="screens">
+        <li><a class="card" data-screen="1" href="1._main_announcement_16_9/code.html">
+          <span class="thumb"><iframe tabindex="-1" aria-hidden="true" title="Preview of screen 1" data-src="1._main_announcement_%O/code.html"></iframe></span>
+          <span class="card-title">1 Main announcement</span>
+          <span class="card-note">Featured seminar, date and event QR code</span>
+        </a></li>
+        <li><a class="card" data-screen="2" href="2._today_s_schedule_16_9/code.html">
+          <span class="thumb"><iframe tabindex="-1" aria-hidden="true" title="Preview of screen 2" data-src="2._today_s_schedule_%O/code.html"></iframe></span>
+          <span class="card-title">2 Today’s schedule</span>
+          <span class="card-note">Five engineering activities and tomorrow’s preview</span>
+        </a></li>
+        <li><a class="card" data-screen="3" href="3._urgent_notice_16_9/code.html">
+          <span class="thumb"><iframe tabindex="-1" aria-hidden="true" title="Preview of screen 3" data-src="3._urgent_notice_%O/code.html"></iframe></span>
+          <span class="card-title">3 Urgent notice</span>
+          <span class="card-note">Reserved for urgent laboratory and campus notices, not in the loop</span>
+        </a></li>
+        <li><a class="card" data-screen="4" href="4._reverse_polarity_test_16_9/code.html">
+          <span class="thumb"><iframe tabindex="-1" aria-hidden="true" title="Preview of screen 4" data-src="4._reverse_polarity_test_%O/code.html"></iframe></span>
+          <span class="card-title">4 Reverse polarity</span>
+          <span class="card-note">Dark text on white, for legibility tests</span>
+        </a></li>
+        <li><a class="card card-player" data-screen="player" href="player_16_9/code.html">
+          <span class="thumb"><iframe tabindex="-1" aria-hidden="true" title="Preview of the player" data-src="player_%O/code.html"></iframe></span>
+          <span class="card-title">Player</span>
+          <span class="card-note">Screen 1, then screen 2, on a loop</span>
+        </a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="h-docs">
+      <h2 id="h-docs">Specs and components</h2>
+      <ul class="hub-list">
+        <li><a href="signage_spec_token_annotation/code.html">Spec and token reference</a><span>Colours, type and motion. Click a colour value to copy it.</span></li>
+        <li><a href="components/announcement-card.html">Announcement card</a><span>Default and reverse</span></li>
+        <li><a href="components/category-tag.html">Category tag</a><span>Seminar, IEEE and Laboratory</span></li>
+        <li><a href="components/date-time-block.html">Date and time block</a><span>Default and reverse</span></li>
+        <li><a href="components/event-row.html">Event row</a><span>Default and next</span></li>
+        <li><a href="components/footer-bar.html">Footer bar</a><span>Links to screen 1</span></li>
+        <li><a href="components/qr-block.html">QR block</a><span>Landscape and portrait</span></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="h-keys">
+      <h2 id="h-keys">Keyboard</h2>
+      <p class="hub-keys">On any screen: <b>1</b> to <b>4</b> open a screen, <b>←</b> <b>→</b> step through them, <b>P</b> player, <b>O</b> switch 16:9 and 9:16, <b>H</b> back here, <b>F</b> fullscreen, <b>R</b> replay the entrance, <b>?</b> list the keys. Move the pointer to show the navigation bar. In the player, <b>←</b> <b>→</b> change slide and <b>Space</b> pauses.</p>
+    </section>
+  </main>
+  <script src="assets/js/hub.js"></script>
+</body>
+</html>

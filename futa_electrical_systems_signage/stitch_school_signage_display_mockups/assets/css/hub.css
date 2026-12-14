@@ -1,0 +1,50 @@
+/* Hub page. Same palette, typeface and flat style as the signage system; sizes are for a normal screen, not a 10 ft display. */
+:root {
+  --bg: #0B1F3A; --surface: #14305A; --text: #FFFFFF; --muted: #A8C8F0; --outline: #2B4C7E;
+  --fade: 400ms;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 400 18px/1.5 'Atkinson Hyperlegible Next', Inter, sans-serif; letter-spacing: .2px;
+  -webkit-font-smoothing: antialiased;
+}
+.hub { max-width: 1200px; margin: 0 auto; padding: 48px 32px 64px; display: flex; flex-direction: column; gap: 48px; }
+h1 { margin: 0; font-size: 44px; line-height: 1.15; font-weight: 700; }
+h2 { margin: 0 0 16px; font-size: 26px; line-height: 1.2; font-weight: 700; }
+.hub-head { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.hub-lede { margin: 0; color: var(--muted); max-width: 60ch; }
+
+.hub-toggle { display: inline-flex; margin-top: 12px; padding: 4px; gap: 4px; background: var(--surface); border-radius: 16px; }
+.hub-toggle button {
+  appearance: none; border: 0; background: transparent; color: var(--text); cursor: pointer;
+  font-family: inherit; font-size: 17px; font-weight: 500; line-height: 1.2; padding: 10px 18px; border-radius: 12px;
+  transition: background-color var(--fade) ease-in-out, color var(--fade) ease-in-out;
+}
+.hub-toggle button:hover { background: var(--bg); }
+.hub-toggle button[aria-pressed="true"] { background: var(--text); color: var(--bg); }
+.hub-toggle button:focus-visible, .card:focus-visible, .hub-list a:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+
+.hub-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 24px; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+.hub[data-orient="9_16"] .hub-grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.card {
+  display: flex; flex-direction: column; gap: 8px; height: 100%;
+  padding: 16px; background: var(--surface); color: var(--text); text-decoration: none; border-radius: 16px;
+  transition: background-color var(--fade) ease-in-out;
+}
+.card:hover { background: #1b3d70; }
+.thumb { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; background: var(--bg); }
+.hub[data-orient="9_16"] .thumb { aspect-ratio: 9 / 16; }
+.thumb iframe { position: absolute; left: 0; top: 0; border: 0; pointer-events: none; transform-origin: 0 0; background: var(--bg); }
+.card-title { font-size: 22px; font-weight: 700; margin-top: 8px; }
+.card-note { color: var(--muted); font-size: 16px; }
+
+.hub-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 12px 32px; }
+.hub-list li { display: flex; flex-direction: column; padding: 12px 0; border-top: 2px solid var(--outline); }
+.hub-list a { color: var(--text); font-weight: 700; font-size: 20px; width: fit-content; }
+.hub-list span { color: var(--muted); font-size: 16px; }
+.hub-keys { margin: 0; max-width: 78ch; color: var(--muted); }
+.hub-keys b { color: var(--text); font-weight: 700; }
+
+@media (prefers-reduced-motion: reduce) { .hub-toggle button, .card { transition: none; } }

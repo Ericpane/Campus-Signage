@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Player (16:9) — SESE Announcement Board</title>
+  <link rel="stylesheet" href="../assets/css/tailwind.css">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/signage.css">
+  <script src="../assets/js/tokens.js"></script>
+  <script src="../assets/js/signage.js"></script>
+</head>
+<body class="bg-background m-0 antialiased">
+  <main id="player" data-component-id="player-stage" data-screen="player-16-9" class="relative w-[1920px] h-[1080px] overflow-hidden bg-background">
+    <iframe id="slide-1" data-hold-token="slide-hold-standard" title="Main announcement" src="../1._main_announcement_16_9/code.html" scrolling="no" tabindex="-1" aria-hidden="false"
+            class="absolute left-0 top-0 w-[1920px] h-[1080px] border-0 pointer-events-none transition-opacity duration-slide-fade ease-slide-fade motion-reduce:transition-none"
+            style="opacity:1; z-index:2"></iframe>
+    <iframe id="slide-2" data-hold-token="slide-hold-schedule" title="Today's schedule" src="../2._today_s_schedule_16_9/code.html" scrolling="no" tabindex="-1" aria-hidden="true"
+            class="absolute left-0 top-0 w-[1920px] h-[1080px] border-0 pointer-events-none transition-opacity duration-slide-fade ease-slide-fade motion-reduce:transition-none"
+            style="opacity:0; z-index:1"></iframe>
+  </main>
+  <script src="../assets/js/player.js"></script>
+</body></html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2. Today&#39;s Schedule (9:16) — SESE Announcement Board</title>
+  <link rel="stylesheet" href="../assets/css/tailwind.css">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/signage.css">
+  <script src="../assets/js/tokens.js"></script>
+  <script src="../assets/js/signage.js"></script>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <main id="screen" data-screen="2-todays-schedule-9-16" class="w-[1080px] h-[1920px] overflow-hidden px-safe-x-portrait py-safe-y-portrait flex flex-col justify-between gap-gap-lg">
+    <!-- Zone 1: Hero Header -->
+    <header data-zone="header" class="flex flex-col items-start gap-gap-xs">
+      <h1 class="font-headline text-headline text-on-background" data-design-text-token="headline">Today</h1>
+      <p class="font-body text-body-key text-secondary-text tabular-nums" data-design-text-token="body-key">Wed, Oct 15 • 10:42 AM</p>
+    </header>
+
+    <!-- Zone 2: Event List (Max 5 Rows) -->
+    <section data-zone="events" aria-label="Today&#39;s events" class="flex flex-col gap-gap-md">
+      <!-- COMPONENT: event-row-default (next) -->
+      <div data-component-id="event-row-default" data-component-type="event-row" data-component-variant="default" data-component-state="next" class="bg-surface text-on-surface px-gap-lg py-gap-md rounded-md flex flex-col gap-gap-sm">
+        <div class="flex items-baseline justify-between gap-gap-md">
+          <span class="font-body text-body-key text-accent tabular-nums" data-design-text-token="body-key">9:00 AM</span>
+          <span class="font-fine text-fine text-secondary-text tabular-nums" data-design-text-token="fine">Lecture Theatre 1</span>
+        </div>
+        <div class="flex items-center justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-surface" data-design-text-token="body-key">Power Systems Research Seminar</span>
+          <!-- COMPONENT: category-tag-academic -->
+          <span data-component-id="category-tag-academic" data-component-type="category-tag" data-component-variant="academic" data-component-polarity="default" class="inline-flex items-center gap-gap-xs bg-background text-on-background px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">school</span>
+            <span>Seminar</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- COMPONENT: event-row-default -->
+      <div data-component-id="event-row-default" data-component-type="event-row" data-component-variant="default" class="bg-surface text-on-surface px-gap-lg py-gap-md rounded-md flex flex-col gap-gap-sm">
+        <div class="flex items-baseline justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-surface tabular-nums" data-design-text-token="body-key">10:30 AM</span>
+          <span class="font-fine text-fine text-secondary-text tabular-nums" data-design-text-token="fine">Electrical Engineering Lab</span>
+        </div>
+        <div class="flex items-center justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-surface" data-design-text-token="body-key">IEEE FUTA Student Branch Workshop</span>
+          <!-- COMPONENT: category-tag-club -->
+          <span data-component-id="category-tag-club" data-component-type="category-tag" data-component-variant="club" data-component-polarity="default" class="inline-flex items-center gap-gap-xs bg-background text-on-background px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">groups</span>
+            <span>IEEE</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- COMPONENT: event-row-default -->
+      <div data-component-id="event-row-default" data-component-type="event-row" data-component-variant="default" class="bg-surface text-on-surface px-gap-lg py-gap-md rounded-md flex flex-col gap-gap-sm">
+        <div class="flex items-baseline justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-surface tabular-nums" data-design-text-token="body-key">12:00 PM</span>
+          <span class="font-fine text-fine text-secondary-text" data-design-text-token="fine">SESE Conference Room</span>
+        </div>
+        <div class="flex items-center justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-surface" data-design-text-token="body-key">Embedded Systems Design Clinic</span>
+          <!-- COMPONENT: category-tag-sports -->
+          <span data-component-id="category-tag-sports" data-component-type="category-tag" data-component-variant="sports" data-component-polarity="default" class="inline-flex items-center gap-gap-xs bg-background text-on-background px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">sports_basketball</span>
+            <span>Laboratory</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- COMPONENT: event-row-default -->
+      <div data-component-id="event-row-default" data-component-type="event-row" data-component-variant="default" class="bg-surface text-on-surface px-gap-lg py-gap-md rounded-md flex flex-col gap-gap-sm">
+        <div class="flex items-baseline justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-surface tabular-nums" data-design-text-token="body-key">1:30 PM</span>
+          <span class="font-fine text-fine text-secondary-text tabular-nums" data-design-text-token="fine">Power Systems Lab</span>
+        </div>
+        <div class="flex items-center justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-surface" data-design-text-token="body-key">Renewable Energy Project Meeting</span>
+          <!-- COMPONENT: category-tag-club -->
+          <span data-component-id="category-tag-club" data-component-type="category-tag" data-component-variant="club" data-component-polarity="default" class="inline-flex items-center gap-gap-xs bg-background text-on-background px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">groups</span>
+            <span>IEEE</span>
+          </span>
+        </div>
+      </div>
+
+      <!-- COMPONENT: event-row-default -->
+      <div data-component-id="event-row-default" data-component-type="event-row" data-component-variant="default" class="bg-surface text-on-surface px-gap-lg py-gap-md rounded-md flex flex-col gap-gap-sm">
+        <div class="flex items-baseline justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-surface tabular-nums" data-design-text-token="body-key">3:00 PM</span>
+          <span class="font-fine text-fine text-secondary-text tabular-nums" data-design-text-token="fine">Machines Laboratory</span>
+        </div>
+        <div class="flex items-center justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-surface" data-design-text-token="body-key">Electrical Machines Tutorial</span>
+          <!-- COMPONENT: category-tag-academic -->
+          <span data-component-id="category-tag-academic" data-component-type="category-tag" data-component-variant="academic" data-component-polarity="default" class="inline-flex items-center gap-gap-xs bg-background text-on-background px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">school</span>
+            <span>Seminar</span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Zone 3: Footer with Next-Day Preview & QR -->
+    <!-- COMPONENT: footer-bar-default -->
+    <footer data-component-id="footer-bar-default" data-component-type="footer-bar" data-component-variant="default" data-zone="footer" class="flex items-center justify-between gap-gap-md bg-surface text-on-surface p-panel-pad rounded-md">
+      <a href="../1._main_announcement_9_16/code.html" class="flex flex-col gap-gap-xs focus-visible:ring-2 focus-visible:ring-on-background rounded-sm">
+        <p class="font-body text-body-key text-on-surface" data-design-text-token="body-key">Tomorrow: Power Systems Research Seminar • 10:00 AM</p>
+        <p class="font-fine text-fine text-secondary-text" data-design-text-token="fine">sese.futa.edu.ng/schedule</p>
+      </a>
+      <div class="bg-reverse-bg p-gap-xs rounded-sm shrink-0">
+        <svg width="112" height="112" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="QR code for sese.futa.edu.ng/schedule">
+            <rect width="21" height="21" fill="#FFFFFF"></rect>
+            <path d="M0 0h7v7H0V0zm1 1v5h5V1H1zm1 1h3v3H2V2zm12-2h7v7h-7V0zm1 1v5h5V1h-5zm1 1h3v3h-3V2zM0 14h7v7H0v-7zm1 1v5h5v-5H1zm1 1h3v3H2v-3zM8 0h2v2H8V0zm3 1h2v1h-2V1zm-2 2h2v2H9V3zm3 1h1v3h-1V4zM8 6h2v2H8V6zm2 2h3v2h-3V8zm4 0h2v2h-2V8zm3 0h2v3h-2V8zm2 3h2v2h-2v-2zm-5 1h3v2h-3v-2zm-4 1h2v2h-2v-2zm-2-2h2v2H8v-2zm0 4h2v2H8v-2zm3 1h2v2h-2v-2zm3-1h2v3h-2v-3zm3 2h2v2h-2v-2zm-3 3h3v2h-3v-2zm-5 1h2v2H9v-2zm3 0h2v2h-2v-2zm7-1h2v2h-2v-2z" fill="#0B1F3A"></path>
+          </svg>
+      </div>
+    </footer>
+  </main>
+
+</body></html>

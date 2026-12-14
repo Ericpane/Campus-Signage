@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4. Reverse Polarity Test (16:9) — SESE Announcement Board</title>
+  <link rel="stylesheet" href="../assets/css/tailwind.css">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/signage.css">
+  <script src="../assets/js/tokens.js"></script>
+  <script src="../assets/js/signage.js"></script>
+</head>
+<body class="bg-reverse-bg text-on-reverse-bg font-body antialiased">
+  <main id="screen" data-screen="1-main-announcement-16-9" class="w-[1920px] h-[1080px] overflow-hidden px-safe-x-landscape py-safe-y-landscape grid grid-cols-12 grid-rows-[1fr] gap-gap-xl items-stretch">
+    <!-- Hero Zone (col-span-8, 66.7%) -->
+    <section data-zone="hero" class="col-span-8 flex flex-col justify-center min-w-0">
+      <!-- COMPONENT: announcement-card-reverse -->
+      <article data-component-id="announcement-card-reverse" data-component-type="announcement-card" data-component-variant="reverse" class="flex flex-col items-start gap-gap-lg text-left">
+        <h1 class="font-headline text-headline text-on-reverse-bg whitespace-nowrap" data-design-text-token="headline">
+          IEEE Student<br>Workshop This Week
+        </h1>
+        <p class="font-body text-body text-on-reverse-bg text-pretty max-w-4xl" data-design-text-token="body">Practical sessions on circuit design, embedded systems and engineering innovation.</p>
+        <p class="font-body text-body-key text-reverse-accent tabular-nums" data-design-text-token="body-key">Thu, Dec 17 • 10:00 AM – 1:00 PM</p>
+      </article>
+    </section>
+
+    <!-- Secondary Utility Zone (col-span-4, 33.3%) -->
+    <aside data-zone="utility" class="col-span-4 bg-reverse-surface text-on-reverse-surface rounded-md p-panel-pad flex flex-col justify-between min-w-0">
+      <a href="../2._today_s_schedule_16_9/code.html" class="focus-visible:ring-2 focus-visible:ring-on-reverse-bg rounded-sm" aria-label="Next up: SESE Activities Schedule">
+        <p class="font-body text-body-key text-on-reverse-surface" data-design-text-token="body-key">Next up: SESE Activities Schedule</p>
+      </a>
+
+      <!-- COMPONENT: qr-block-reverse -->
+      <div data-component-id="qr-block-reverse" data-component-type="qr-block" data-component-variant="reverse" class="flex flex-col items-start gap-gap-sm min-w-0">
+        <div class="bg-reverse-bg p-gap-sm rounded-sm">
+          <svg width="160" height="160" viewBox="0 0 21 21" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="QR code for sese.futa.edu.ng/events">
+            <rect width="21" height="21" fill="#FFFFFF"></rect>
+            <path d="M0 0h7v7H0V0zm1 1v5h5V1H1zm1 1h3v3H2V2zm12-2h7v7h-7V0zm1 1v5h5V1h-5zm1 1h3v3h-3V2zM0 14h7v7H0v-7zm1 1v5h5v-5H1zm1 1h3v3H2v-3zM8 0h2v2H8V0zm3 1h2v1h-2V1zm-2 2h2v2H9V3zm3 1h1v3h-1V4zM8 6h2v2H8V6zm2 2h3v2h-3V8zm4 0h2v2h-2V8zm3 0h2v3h-2V8zm2 3h2v2h-2v-2zm-5 1h3v2h-3v-2zm-4 1h2v2h-2v-2zm-2-2h2v2H8v-2zm0 4h2v2H8v-2zm3 1h2v2h-2v-2zm3-1h2v3h-2v-3zm3 2h2v2h-2v-2zm-3 3h3v2h-3v-2zm-5 1h2v2H9v-2zm3 0h2v2h-2v-2zm7-1h2v2h-2v-2z" fill="#0B1F3A"></path>
+          </svg>
+        </div>
+        <p class="font-fine text-fine text-on-reverse-surface" data-design-text-token="fine">sese.futa.edu.ng/events</p>
+      </div>
+
+      <a href="../1._main_announcement_16_9/code.html" class="font-fine text-fine text-reverse-secondary underline focus-visible:ring-2 focus-visible:ring-on-reverse-bg rounded-sm" aria-label="Back to primary display" data-prototype-nav="true">Back to primary display</a>
+    </aside>
+  </main>
+
+</body></html>

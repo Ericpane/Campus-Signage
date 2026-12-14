@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Component: Date Time Block — SESE Announcement Board</title>
+  <link rel="stylesheet" href="../assets/css/tailwind.css">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/signage.css">
+  <script src="../assets/js/tokens.js"></script>
+  <script src="../assets/js/signage.js"></script>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <main id="sheet" data-sheet="date-time-block" class="w-[1920px] px-safe-x-landscape py-safe-y-landscape flex flex-col gap-gap-xl">
+    <section data-stage="default" class="bg-background text-on-background rounded-md p-panel-pad flex flex-col gap-gap-md items-start">
+      <p class="font-fine text-fine text-secondary-text" data-design-text-token="fine">date-time-block-default (white time; no gold)</p>
+      <div class="bg-surface text-on-surface rounded-md p-panel-pad w-[544px]"><!-- COMPONENT: date-time-block-default -->
+      <div data-component-id="date-time-block-default" data-component-type="date-time-block" data-component-variant="default" class="flex flex-col gap-gap-xs">
+        <p class="font-body text-body-key text-on-surface tabular-nums" data-design-text-token="body-key">10:42 AM</p>
+        <p class="font-fine text-fine text-secondary-text" data-design-text-token="fine">Wed, Oct 15</p>
+      </div></div>
+    </section>
+
+    <section data-stage="reverse" class="bg-reverse-bg text-on-reverse-bg rounded-md p-panel-pad flex flex-col gap-gap-md items-start">
+      <p class="font-fine text-fine text-reverse-secondary" data-design-text-token="fine">date-time-block-reverse</p>
+      <div class="bg-reverse-surface text-on-reverse-surface rounded-md p-panel-pad w-[544px]"><!-- COMPONENT: date-time-block-reverse -->
+      <div data-component-id="date-time-block-reverse" data-component-type="date-time-block" data-component-variant="reverse" class="flex flex-col gap-gap-xs">
+        <p class="font-body text-body-key text-on-reverse-surface tabular-nums" data-design-text-token="body-key">10:42 AM</p>
+        <p class="font-fine text-fine text-reverse-secondary" data-design-text-token="fine">Wed, Oct 15</p>
+      </div></div>
+    </section>
+
+  </main>
+</body></html>

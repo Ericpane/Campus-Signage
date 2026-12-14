@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Component: Event Row — SESE Announcement Board</title>
+  <link rel="stylesheet" href="../assets/css/tailwind.css">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/signage.css">
+  <script src="../assets/js/tokens.js"></script>
+  <script src="../assets/js/signage.js"></script>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <main id="sheet" data-sheet="event-row" class="w-[1920px] px-safe-x-landscape py-safe-y-landscape flex flex-col gap-gap-xl">
+    <section data-stage="default" class="bg-background text-on-background rounded-md p-panel-pad flex flex-col gap-gap-md items-start">
+      <p class="font-fine text-fine text-secondary-text" data-design-text-token="fine">event-row-default • landscape • default (time in on-surface) and next (single accent on time)</p>
+      <div class="w-[1728px] max-w-full"><div class="flex flex-col gap-gap-sm"><!-- COMPONENT: event-row-default -->
+      <div data-component-id="event-row-default" data-component-type="event-row" data-component-variant="default" class="grid grid-cols-12 items-center gap-gap-md bg-surface text-on-surface px-gap-lg py-gap-md rounded-md">
+        <div class="col-span-2 font-body text-body-key text-on-surface tabular-nums" data-design-text-token="body-key">12:00 PM</div>
+        <div class="col-span-5 font-body text-body-key text-on-surface" data-design-text-token="body-key">Embedded Systems Design Clinic</div>
+        <div class="col-span-3 flex justify-start">
+          <!-- COMPONENT: category-tag-sports -->
+          <span data-component-id="category-tag-sports" data-component-type="category-tag" data-component-variant="sports" data-component-polarity="default" class="inline-flex items-center gap-gap-xs bg-background text-on-background px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">sports_basketball</span>
+            <span>Laboratory</span>
+          </span>
+        </div>
+        <div class="col-span-2 text-right font-fine text-fine text-secondary-text" data-design-text-token="fine">SESE Conference Room</div>
+      </div>
+<!-- COMPONENT: event-row-default (next) -->
+      <div data-component-id="event-row-default" data-component-type="event-row" data-component-variant="default" data-component-state="next" class="grid grid-cols-12 items-center gap-gap-md bg-surface text-on-surface px-gap-lg py-gap-md rounded-md">
+        <div class="col-span-2 font-body text-body-key text-accent tabular-nums" data-design-text-token="body-key">9:00 AM</div>
+        <div class="col-span-5 font-body text-body-key text-on-surface" data-design-text-token="body-key">Power Systems Research Seminar</div>
+        <div class="col-span-3 flex justify-start">
+          <!-- COMPONENT: category-tag-academic -->
+          <span data-component-id="category-tag-academic" data-component-type="category-tag" data-component-variant="academic" data-component-polarity="default" class="inline-flex items-center gap-gap-xs bg-background text-on-background px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">school</span>
+            <span>Seminar</span>
+          </span>
+        </div>
+        <div class="col-span-2 text-right font-fine text-fine text-secondary-text tabular-nums" data-design-text-token="fine">Lecture Theatre 1</div>
+      </div></div></div>
+    </section>
+
+    <section data-stage="default" class="bg-background text-on-background rounded-md p-panel-pad flex flex-col gap-gap-md items-start">
+      <p class="font-fine text-fine text-secondary-text" data-design-text-token="fine">event-row-default • portrait • default (time in on-surface) and next (single accent on time)</p>
+      <div class="w-[972px] max-w-full"><div class="flex flex-col gap-gap-sm"><!-- COMPONENT: event-row-default -->
+      <div data-component-id="event-row-default" data-component-type="event-row" data-component-variant="default" class="bg-surface text-on-surface px-gap-lg py-gap-md rounded-md flex flex-col gap-gap-sm">
+        <div class="flex items-baseline justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-surface tabular-nums" data-design-text-token="body-key">12:00 PM</span>
+          <span class="font-fine text-fine text-secondary-text" data-design-text-token="fine">SESE Conference Room</span>
+        </div>
+        <div class="flex items-center justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-surface" data-design-text-token="body-key">Embedded Systems Design Clinic</span>
+          <!-- COMPONENT: category-tag-sports -->
+          <span data-component-id="category-tag-sports" data-component-type="category-tag" data-component-variant="sports" data-component-polarity="default" class="inline-flex items-center gap-gap-xs bg-background text-on-background px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">sports_basketball</span>
+            <span>Laboratory</span>
+          </span>
+        </div>
+      </div>
+<!-- COMPONENT: event-row-default (next) -->
+      <div data-component-id="event-row-default" data-component-type="event-row" data-component-variant="default" data-component-state="next" class="bg-surface text-on-surface px-gap-lg py-gap-md rounded-md flex flex-col gap-gap-sm">
+        <div class="flex items-baseline justify-between gap-gap-md">
+          <span class="font-body text-body-key text-accent tabular-nums" data-design-text-token="body-key">9:00 AM</span>
+          <span class="font-fine text-fine text-secondary-text tabular-nums" data-design-text-token="fine">Lecture Theatre 1</span>
+        </div>
+        <div class="flex items-center justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-surface" data-design-text-token="body-key">Power Systems Research Seminar</span>
+          <!-- COMPONENT: category-tag-academic -->
+          <span data-component-id="category-tag-academic" data-component-type="category-tag" data-component-variant="academic" data-component-polarity="default" class="inline-flex items-center gap-gap-xs bg-background text-on-background px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">school</span>
+            <span>Seminar</span>
+          </span>
+        </div>
+      </div></div></div>
+    </section>
+
+    <section data-stage="reverse" class="bg-reverse-bg text-on-reverse-bg rounded-md p-panel-pad flex flex-col gap-gap-md items-start">
+      <p class="font-fine text-fine text-reverse-secondary" data-design-text-token="fine">event-row-reverse • landscape • default (time in on-surface) and next (single accent on time)</p>
+      <div class="w-[1728px] max-w-full"><div class="flex flex-col gap-gap-sm"><!-- COMPONENT: event-row-reverse -->
+      <div data-component-id="event-row-reverse" data-component-type="event-row" data-component-variant="reverse" class="grid grid-cols-12 items-center gap-gap-md bg-reverse-surface text-on-reverse-surface px-gap-lg py-gap-md rounded-md">
+        <div class="col-span-2 font-body text-body-key text-on-reverse-surface tabular-nums" data-design-text-token="body-key">12:00 PM</div>
+        <div class="col-span-5 font-body text-body-key text-on-reverse-surface" data-design-text-token="body-key">Embedded Systems Design Clinic</div>
+        <div class="col-span-3 flex justify-start">
+          <!-- COMPONENT: category-tag-sports-reverse -->
+          <span data-component-id="category-tag-sports-reverse" data-component-type="category-tag" data-component-variant="sports" data-component-polarity="reverse" class="inline-flex items-center gap-gap-xs bg-reverse-bg text-on-reverse-bg px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">sports_basketball</span>
+            <span>Laboratory</span>
+          </span>
+        </div>
+        <div class="col-span-2 text-right font-fine text-fine text-reverse-secondary" data-design-text-token="fine">SESE Conference Room</div>
+      </div>
+<!-- COMPONENT: event-row-reverse (next) -->
+      <div data-component-id="event-row-reverse" data-component-type="event-row" data-component-variant="reverse" data-component-state="next" class="grid grid-cols-12 items-center gap-gap-md bg-reverse-surface text-on-reverse-surface px-gap-lg py-gap-md rounded-md">
+        <div class="col-span-2 font-body text-body-key text-reverse-accent tabular-nums" data-design-text-token="body-key">9:00 AM</div>
+        <div class="col-span-5 font-body text-body-key text-on-reverse-surface" data-design-text-token="body-key">Power Systems Research Seminar</div>
+        <div class="col-span-3 flex justify-start">
+          <!-- COMPONENT: category-tag-academic-reverse -->
+          <span data-component-id="category-tag-academic-reverse" data-component-type="category-tag" data-component-variant="academic" data-component-polarity="reverse" class="inline-flex items-center gap-gap-xs bg-reverse-bg text-on-reverse-bg px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">school</span>
+            <span>Seminar</span>
+          </span>
+        </div>
+        <div class="col-span-2 text-right font-fine text-fine text-reverse-secondary tabular-nums" data-design-text-token="fine">Lecture Theatre 1</div>
+      </div></div></div>
+    </section>
+
+    <section data-stage="reverse" class="bg-reverse-bg text-on-reverse-bg rounded-md p-panel-pad flex flex-col gap-gap-md items-start">
+      <p class="font-fine text-fine text-reverse-secondary" data-design-text-token="fine">event-row-reverse • portrait • default (time in on-surface) and next (single accent on time)</p>
+      <div class="w-[972px] max-w-full"><div class="flex flex-col gap-gap-sm"><!-- COMPONENT: event-row-reverse -->
+      <div data-component-id="event-row-reverse" data-component-type="event-row" data-component-variant="reverse" class="bg-reverse-surface text-on-reverse-surface px-gap-lg py-gap-md rounded-md flex flex-col gap-gap-sm">
+        <div class="flex items-baseline justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-reverse-surface tabular-nums" data-design-text-token="body-key">12:00 PM</span>
+          <span class="font-fine text-fine text-reverse-secondary" data-design-text-token="fine">SESE Conference Room</span>
+        </div>
+        <div class="flex items-center justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-reverse-surface" data-design-text-token="body-key">Embedded Systems Design Clinic</span>
+          <!-- COMPONENT: category-tag-sports-reverse -->
+          <span data-component-id="category-tag-sports-reverse" data-component-type="category-tag" data-component-variant="sports" data-component-polarity="reverse" class="inline-flex items-center gap-gap-xs bg-reverse-bg text-on-reverse-bg px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">sports_basketball</span>
+            <span>Laboratory</span>
+          </span>
+        </div>
+      </div>
+<!-- COMPONENT: event-row-reverse (next) -->
+      <div data-component-id="event-row-reverse" data-component-type="event-row" data-component-variant="reverse" data-component-state="next" class="bg-reverse-surface text-on-reverse-surface px-gap-lg py-gap-md rounded-md flex flex-col gap-gap-sm">
+        <div class="flex items-baseline justify-between gap-gap-md">
+          <span class="font-body text-body-key text-reverse-accent tabular-nums" data-design-text-token="body-key">9:00 AM</span>
+          <span class="font-fine text-fine text-reverse-secondary tabular-nums" data-design-text-token="fine">Lecture Theatre 1</span>
+        </div>
+        <div class="flex items-center justify-between gap-gap-md">
+          <span class="font-body text-body-key text-on-reverse-surface" data-design-text-token="body-key">Power Systems Research Seminar</span>
+          <!-- COMPONENT: category-tag-academic-reverse -->
+          <span data-component-id="category-tag-academic-reverse" data-component-type="category-tag" data-component-variant="academic" data-component-polarity="reverse" class="inline-flex items-center gap-gap-xs bg-reverse-bg text-on-reverse-bg px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">school</span>
+            <span>Seminar</span>
+          </span>
+        </div>
+      </div></div></div>
+    </section>
+
+  </main>
+</body></html>

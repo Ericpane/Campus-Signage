@@ -1,0 +1,99 @@
+/* Shared runtime styles for every signage page.
+   Flat colours only (no gradients, glow or shadows) and opacity-only motion, as the design system requires. */
+
+/* Icon font (Material Symbols Outlined, 3-icon subset in fonts.css) */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: 400;
+  font-style: normal;
+  font-size: 24px;
+  letter-spacing: normal;
+  text-transform: none;
+  word-wrap: normal;
+  font-feature-settings: 'liga';
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Fit-to-window: frames keep their native 1920x1080 / 1080x1920 layout and are scaled as one piece by signage.js.
+   On a display that matches the frame the scale is exactly 1. */
+html.sig-fit,
+html.sig-fit body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+html.sig-fit #screen,
+html.sig-fit #player { position: absolute; left: 0; top: 0; }
+html.sig-sheet body { overflow-x: hidden; }
+
+/* Entrance setup: the frame stays hidden until signage.js has prepared the fades, so nothing flashes. */
+html.sig-prep #screen { visibility: hidden; }
+
+/* Hide the pointer on a kiosk once nobody is using it. */
+html.sig-idle.sig-fit { cursor: none; }
+
+/* ---- Navigation overlay (hidden until the pointer or keyboard is used) ---- */
+.sig-hud {
+  position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%);
+  z-index: 2147483000;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px;
+  max-width: calc(100vw - 24px);
+  padding: 6px;
+  background: #14305A; color: #FFFFFF;
+  border: 2px solid #2B4C7E; border-radius: 16px;
+  font: 500 15px/1.2 'Atkinson Hyperlegible Next', Inter, sans-serif; letter-spacing: .2px;
+  opacity: 0; visibility: hidden;
+  transition: opacity 400ms ease-in-out, visibility 0s linear 400ms;
+}
+.sig-hud.sig-on, .sig-hud:focus-within { opacity: 1; visibility: visible; transition-delay: 0s; }
+.sig-hud a, .sig-hud button {
+  appearance: none; -webkit-appearance: none;
+  display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px;
+  background: transparent; color: #FFFFFF; font: inherit; line-height: 1.2;
+  border: 0; border-radius: 12px; text-decoration: none; cursor: pointer; white-space: nowrap;
+}
+.sig-hud a:hover, .sig-hud button:hover { background: #0B1F3A; }
+.sig-hud a:focus-visible, .sig-hud button:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 1px; }
+.sig-hud a[aria-current="page"] { background: #FFFFFF; color: #0B1F3A; }
+.sig-hud .sig-sep { width: 2px; align-self: stretch; margin: 4px 4px; background: #2B4C7E; }
+.sig-hud .sig-count { padding: 0 8px; color: #A8C8F0; font-variant-numeric: tabular-nums; }
+
+.sig-keys {
+  position: fixed; left: 50%; bottom: 84px; transform: translateX(-50%);
+  z-index: 2147483000;
+  min-width: 280px; max-width: calc(100vw - 24px); padding: 16px 20px;
+  background: #14305A; color: #FFFFFF; border: 2px solid #2B4C7E; border-radius: 16px;
+  font: 400 15px/1.5 'Atkinson Hyperlegible Next', Inter, sans-serif;
+  opacity: 0; visibility: hidden;
+  transition: opacity 400ms ease-in-out, visibility 0s linear 400ms;
+}
+.sig-keys.sig-on { opacity: 1; visibility: visible; transition-delay: 0s; }
+.sig-keys dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; margin: 0; }
+.sig-keys dt { font-weight: 700; color: #FFFFFF; white-space: nowrap; }
+.sig-keys dd { margin: 0; color: #A8C8F0; }
+
+.sig-toast {
+  position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 2147483000;
+  padding: 8px 16px; background: #0B1F3A; color: #FFFFFF; border: 2px solid #2B4C7E; border-radius: 12px;
+  font: 500 15px/1.2 'Atkinson Hyperlegible Next', Inter, sans-serif;
+  opacity: 0; visibility: hidden; transition: opacity 400ms ease-in-out, visibility 0s linear 400ms;
+}
+.sig-toast.sig-on { opacity: 1; visibility: visible; transition-delay: 0s; }
+
+/* Click-to-copy colour values on the spec sheet */
+.sig-copy { cursor: pointer; border-radius: 8px; }
+.sig-copy:hover { text-decoration: underline; }
+.sig-copy:focus-visible { outline: 2px solid #0B1F3A; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .sig-hud, .sig-keys, .sig-toast { transition: none; }
+}
+
+/* Collapsed menu: two small buttons tucked in the corner */
+.sig-hud.sig-mini { left: auto; right: 8px; bottom: 8px; transform: none; }

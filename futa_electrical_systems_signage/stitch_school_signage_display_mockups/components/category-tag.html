@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Component: Category Tag — SESE Announcement Board</title>
+  <link rel="stylesheet" href="../assets/css/tailwind.css">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/signage.css">
+  <script src="../assets/js/tokens.js"></script>
+  <script src="../assets/js/signage.js"></script>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+  <main id="sheet" data-sheet="category-tag" class="w-[1920px] px-safe-x-landscape py-safe-y-landscape flex flex-col gap-gap-xl">
+    <section data-stage="default" class="bg-background text-on-background rounded-md p-panel-pad flex flex-col gap-gap-md items-start">
+      <p class="font-fine text-fine text-secondary-text" data-design-text-token="fine">category-tag • default • Seminar / IEEE / Laboratory (same white text; icon + label distinguish)</p>
+      <div class="flex gap-gap-lg items-center"><!-- COMPONENT: category-tag-academic -->
+          <span data-component-id="category-tag-academic" data-component-type="category-tag" data-component-variant="academic" data-component-polarity="default" class="inline-flex items-center gap-gap-xs bg-background text-on-background px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">school</span>
+            <span>Seminar</span>
+          </span>
+<!-- COMPONENT: category-tag-club -->
+          <span data-component-id="category-tag-club" data-component-type="category-tag" data-component-variant="club" data-component-polarity="default" class="inline-flex items-center gap-gap-xs bg-background text-on-background px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">groups</span>
+            <span>IEEE</span>
+          </span>
+<!-- COMPONENT: category-tag-sports -->
+          <span data-component-id="category-tag-sports" data-component-type="category-tag" data-component-variant="sports" data-component-polarity="default" class="inline-flex items-center gap-gap-xs bg-background text-on-background px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">sports_basketball</span>
+            <span>Laboratory</span>
+          </span></div>
+    </section>
+
+    <section data-stage="reverse" class="bg-reverse-bg text-on-reverse-bg rounded-md p-panel-pad flex flex-col gap-gap-md items-start">
+      <p class="font-fine text-fine text-reverse-secondary" data-design-text-token="fine">category-tag • reverse • Seminar / IEEE / Laboratory</p>
+      <div class="flex gap-gap-lg items-center"><!-- COMPONENT: category-tag-academic-reverse -->
+          <span data-component-id="category-tag-academic-reverse" data-component-type="category-tag" data-component-variant="academic" data-component-polarity="reverse" class="inline-flex items-center gap-gap-xs bg-reverse-bg text-on-reverse-bg px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">school</span>
+            <span>Seminar</span>
+          </span>
+<!-- COMPONENT: category-tag-club-reverse -->
+          <span data-component-id="category-tag-club-reverse" data-component-type="category-tag" data-component-variant="club" data-component-polarity="reverse" class="inline-flex items-center gap-gap-xs bg-reverse-bg text-on-reverse-bg px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">groups</span>
+            <span>IEEE</span>
+          </span>
+<!-- COMPONENT: category-tag-sports-reverse -->
+          <span data-component-id="category-tag-sports-reverse" data-component-type="category-tag" data-component-variant="sports" data-component-polarity="reverse" class="inline-flex items-center gap-gap-xs bg-reverse-bg text-on-reverse-bg px-gap-sm py-gap-xs rounded-sm font-fine text-fine" data-design-text-token="fine">
+            <span class="material-symbols-outlined" aria-hidden="true">sports_basketball</span>
+            <span>Laboratory</span>
+          </span></div>
+    </section>
+
+  </main>
+</body></html>

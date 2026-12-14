@@ -1,0 +1,150 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Signage Spec &amp; Token Annotation — SESE Announcement Board</title>
+  <link rel="stylesheet" href="../assets/css/tailwind.css">
+  <link rel="stylesheet" href="../assets/css/fonts.css">
+  <link rel="stylesheet" href="../assets/css/signage.css">
+  <script src="../assets/js/tokens.js"></script>
+  <script src="../assets/js/signage.js"></script>
+</head>
+<body class="bg-reverse-bg text-on-reverse-bg font-body p-panel-pad antialiased">
+  <section class="flex flex-col gap-gap-lg">
+    <header class="flex items-baseline justify-between border-b border-reverse-surface pb-gap-sm">
+      <h1 class="font-headline text-doc-headline text-on-reverse-bg">Signage Legibility Spec &amp; Token Reference</h1>
+      <span class="font-body text-doc-body text-reverse-secondary tabular-nums">55″ 1080p • 10 ft (3 m) Viewing Distance</span>
+    </header>
+
+    <div class="grid grid-cols-2 gap-gap-lg">
+      <div class="bg-reverse-surface p-gap-md rounded-md flex flex-col gap-gap-sm ">
+        <h2 class="font-headline text-doc-body-key text-on-reverse-surface">Color Tokens (≥ 7:1 Contrast)</h2>
+        <div class="flex flex-col gap-gap-xs text-doc-body">
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Background (Deep Navy)</span>
+            <span class="tabular-nums font-bold">#0B1F3A</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Primary Text (White, 16.5:1)</span>
+            <span class="tabular-nums font-bold">#FFFFFF</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Accent (Gold, 11.8:1) — one per screen</span>
+            <span class="tabular-nums font-bold">#FFD700</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Secondary Text (Light Blue, 9.6:1 / 7.6:1 on surface)</span>
+            <span class="tabular-nums font-bold">#A8C8F0</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Utility Surface (Lighter Navy)</span>
+            <span class="tabular-nums font-bold">#14305A</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Urgent Reserved (Dark Red, white 10.0:1)</span>
+            <span class="tabular-nums font-bold">#8B0000</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Reverse Accent (8.25:1 on white, 7.33:1 on #EDF2F8)</span>
+            <span class="tabular-nums font-bold">#664A00</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Reverse Secondary (10.6:1 on white)</span>
+            <span class="tabular-nums font-bold">#1F3E6E</span>
+          </div>
+        </div>
+      </div>
+      <div class="bg-reverse-surface p-gap-md rounded-md flex flex-col gap-gap-sm ">
+        <h2 class="font-headline text-doc-body-key text-on-reverse-surface">Type Scale &amp; Motion Spec</h2>
+        <div class="flex flex-col gap-gap-xs text-doc-body">
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Family: Atkinson Hyperlegible Next</span>
+            <span class="tabular-nums font-bold">Fallback: Inter</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Headline (72 pt, Bold 700)</span>
+            <span class="tabular-nums font-bold">96 px</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Body (36 pt, Bold 700 / Regular 400)</span>
+            <span class="tabular-nums font-bold">48 px</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Fine Print (24 pt, Medium 500)</span>
+            <span class="tabular-nums font-bold">32 px</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Safe Zone (5% Edge Margin)</span>
+            <span class="tabular-nums font-bold">96 px H / 54 px V</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Safe Zone, portrait</span>
+            <span class="tabular-nums font-bold">54 px H / 96 px V</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Viewing distance (55″ 1080p)</span>
+            <span class="tabular-nums font-bold">10 ft (3 m)</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Motion: cross-fade, opacity only</span>
+            <span class="tabular-nums font-bold">400 ms ease-in-out</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Hold: Screen 1 / Screen 2</span>
+            <span class="tabular-nums font-bold">5000 ms / 12000 ms</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Reduced motion</span>
+            <span class="tabular-nums font-bold">instant cut</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Loop</span>
+            <span class="tabular-nums font-bold">Screens 1 → 2 only</span>
+          </div>
+        </div>
+      </div>
+      <div class="bg-reverse-surface p-gap-md rounded-md flex flex-col gap-gap-sm col-span-2">
+        <h2 class="font-headline text-doc-body-key text-on-reverse-surface">Accent, Content &amp; Layout Rules</h2>
+        <div class="flex flex-col gap-gap-xs text-doc-body">
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Gold: Screen 1</span>
+            <span class="tabular-nums font-bold">event date/time line only</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Gold: Screen 2</span>
+            <span class="tabular-nums font-bold">time of next event (row 1)</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Gold: Screen 3</span>
+            <span class="tabular-nums font-bold">none</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Reverse accent: Screen 4</span>
+            <span class="tabular-nums font-bold">event date/time line only</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Category tags (Academic, Club, Sports)</span>
+            <span class="tabular-nums font-bold">white text + icon + label</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Word budget: Screen 1</span>
+            <span class="tabular-nums font-bold">target ≤ 20 (current 24)</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Word budget: list screens</span>
+            <span class="tabular-nums font-bold">target ≤ 50 (current 51)</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Zone split, landscape (Screen 1)</span>
+            <span class="tabular-nums font-bold">col-span-8 / col-span-4</span>
+          </div>
+          <div class="flex items-center justify-between gap-gap-md">
+            <span>Zone split, portrait (Screen 1)</span>
+            <span class="tabular-nums font-bold">rows 65fr / 35fr</span>
+          </div>
+        </div>
+      </div>
+    </div>
+      <p class="font-body text-doc-body text-reverse-secondary">Text on this sheet uses documentation-only sizes (doc-headline 32 px, doc-body-key 24 px, doc-body 24 px). They are not signage sizes; signage uses only 96 / 48 / 32 px.</p>
+  </section>
+
+</body></html>
